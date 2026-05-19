@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  @apply overflow-hidden bg-halcyon-background font-sans text-halcyon-text antialiased;
+}
+
+@layer components {
+  .input {
+    @apply min-h-[44px] w-full rounded-sentinel border border-halcyon-border bg-white px-3 py-2 text-sm text-halcyon-text;
+    @apply focus:border-halcyon-primary focus:outline-none focus:ring-2 focus:ring-halcyon-primary/20;
+  }
+  .btn-primary {
+    @apply min-h-[44px] rounded-sentinel bg-halcyon-primary px-6 py-2 text-sm font-semibold text-white transition-colors;
+    @apply hover:bg-halcyon-primary-container disabled:opacity-50;
+  }
+  .btn-secondary {
+    @apply min-h-[44px] rounded-sentinel border border-halcyon-primary bg-transparent px-6 py-2 text-sm font-semibold text-halcyon-primary transition-colors;
+    @apply hover:bg-halcyon-primary/5 disabled:opacity-50;
+  }
+}
+
+.sentinel-assessment-table .ka {
+  background-color: transparent;
+  font-size: 0.875rem;
+}
+
+.sentinel-assessment-table .ka-thead-background {
+  background-color: #eff4ff;
+}
+
+.sentinel-assessment-table .ka-thead-cell {
+  padding: 0.875rem 1rem;
+  color: #75777f;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.sentinel-assessment-table .ka-cell {
+  padding: 0.875rem 1rem;
+  color: #0b1c30;
+  border-bottom: 1px solid #e5eeff;
+}
+
+.sentinel-assessment-table .ka-row:hover .ka-cell {
+  background-color: #f8f9ff;
+}
+
+.sentinel-assessment-table .ka-paging {
+  padding: 0.75rem 1rem;
+  border-top: 1px solid #dce9ff;
+}
+
+.sentinel-assessment-table .ka-paging-page-index-active {
+  background-color: #041534;
+  border-color: #041534;
+}
